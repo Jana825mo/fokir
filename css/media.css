@@ -1,0 +1,232 @@
+/* extera-sm */
+@media screen and (max-width: 640px) {
+  .home .layer .heading span {
+    font-size: 22px;
+  }
+  .home .layer .heading h1 {
+    font-size: 38px;
+  }
+  .home .layer .heading p {
+    font-size: 18px;
+  }
+  .testimonial .carousel {
+    width: 90%;
+  }
+  .testimonial .carousel-inner .carousel-item .car-per .person {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    justify-content: flex-end;
+    text-align: start;
+    padding-left: 10px;
+    padding-right: 0px;
+    transform: translateY(50px);
+  }
+  .testimonial .carousel-inner .carousel-item .car-per .person img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    position: absolute;
+    top: -90px;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+  .contact .contact-body button {
+    margin-left: 10px;
+    width: 40%;
+    padding: 0px 10px;
+  }
+  .contact .contact-body {
+    width: 90%;
+  }
+  .blog .blog-items {
+    padding: 0px 40px;
+  }
+  .about ul li {
+    display: block;
+  }
+  .about .about-caption {
+    transform: translateY(30px);
+  }
+  .about .about-border {
+    border: none;
+    margin: auto;
+    margin-bottom: 50px;
+    margin-top: 0;
+    left: 0px;
+  }
+  .about button {
+    width: 30%;
+  }
+}
+/* sm */
+@media screen and (min-width: 640px) {
+  .testimonial .carousel {
+    width: 90%;
+  }
+  .testimonial .carousel-inner .carousel-item .car-per .person {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    justify-content: flex-end;
+    text-align: start;
+    padding-left: 10px;
+    padding-right: 0px;
+    transform: translateY(55px);
+  }
+  .testimonial .carousel-inner .carousel-item .car-per .person img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    position: absolute;
+    top: -90px;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+  .contact .contact-body button {
+    margin-left: 10px;
+    width: 40%;
+    padding: 0px 10px;
+  }
+  .contact .contact-body {
+    width: 90%;
+  }
+  .blog .blog-items {
+    padding: 0px 40px;
+  }
+    .about .about-border {
+    border: none;
+    margin: auto;
+    margin-bottom: 60px;
+    margin-top: 0;
+    left: 0px;
+  }
+   .about button {
+    width: 30%;
+  }
+  
+}
+/* md */
+@media screen and (min-width: 768px) {
+  .testimonial .carousel {
+    width: 80%;
+  }
+  .testimonial .carousel-inner .carousel-item .car-per .person {
+    width: 80%;
+    display: block;
+    text-align: start;
+    padding-left: 10px;
+    padding-right: 70px;
+    transform: translateY(20px);
+  }
+  .testimonial .carousel-inner .carousel-item .car-per .person img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    position: absolute;
+    top: -30px;
+    left: -100px;
+    transform: translateX(0);
+  }
+  .contact .contact-body button {
+    margin-left: 10px;
+    width: 30%;
+    padding: 0px 10px;
+  }
+  .contact .contact-body {
+    width: 80%;
+  }
+  .about .about-caption {
+    transform: translateY(30px);
+  }
+  .about ul li {
+    display: inline-block;
+  }
+  .about .about-border {
+  border-radius: 5px;
+  border: 7px solid #555;
+  margin-top: 0;
+  position: relative;
+  left: 10px;
+  height: 360px;
+  width: 300px;
+}
+  .about button{
+    padding: 0px;
+    width: 30%;
+  }
+}
+@media screen and (min-width: 992px) {
+  .blog iframe {
+    height: 150px;
+  }
+}
+/* lg */
+@media screen and (min-width: 1024px) {
+  .testimonial .carousel {
+    width: 60%;
+  }
+  .testimonial .carousel-inner .carousel-item .car-per .person {
+    width: 80%;
+    display: block;
+    text-align: start;
+    padding-left: 10px;
+    padding-right: 70px;
+    transform: translateY(20px);
+  }
+  .testimonial .carousel-inner .carousel-item .car-per .person img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    position: absolute;
+    top: -30px;
+    left: -100px;
+    transform: translateX(0);
+  }
+  .contact .contact-body button {
+    margin-left: 10px;
+    width: 40%;
+    padding: 0px 10px;
+  }
+  .contact .contact-body {
+    width: 60%;
+  }
+  .blog iframe {
+    height: 150px;
+  }
+  .blog .card .card-body h3 {
+    font-size: 22px;
+  }
+}
+@media screen and (min-width: 1200px) {
+ .blog iframe {
+    height: 185px;
+  }
+}
+/* xl */
+@media screen and (min-width: 1280px) {
+  .contact .contact-body button {
+    margin-left: 10px;
+    width: 20%;
+    padding: 0px 10px;
+  }
+  .contact .contact-body {
+    width: 60%;
+  }
+  .blog iframe {
+    height: 185px;
+  }
+}
+@media screen and (min-width: 1400px) {
+    .blog iframe {
+    height: 218px;
+  }
+}
+/* 2xl */
+@media screen and (min-width: 1536px) {
+  .blog iframe {
+    height: 218px;
+  }
+}
